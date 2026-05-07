@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Life Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Greeting Section -->
+        <div class="greeting-section">
+            <div class="date-time">
+                <div class="current-date" id="currentDate"></div>
+                <div class="current-time" id="currentTime"></div>
+            </div>
+            <h1 class="greeting" id="greeting"></h1>
+        </div>
+
+        <div class="main-grid">
+            <!-- Focus Timer -->
+            <div class="card focus-timer">
+                <h2>🍅 Focus Timer</h2>
+                <div class="timer-display" id="timerDisplay">25:00</div>
+                <div class="timer-controls">
+                    <button id="startTimer" class="btn btn-primary">Start</button>
+                    <button id="stopTimer" class="btn btn-secondary" disabled>Stop</button>
+                    <button id="resetTimer" class="btn btn-secondary">Reset</button>
+                </div>
+            </div>
+
+            <!-- To-Do List -->
+            <div class="card todo-list">
+                <h2>📝 To-Do List</h2>
+                <div class="todo-input">
+                    <input type="text" id="newTaskInput" placeholder="Add a new task..." maxlength="100">
+                    <button id="addTask" class="btn btn-primary">+</button>
+                </div>
+                <div class="todo-list-container" id="todoList">
+                    <!-- Tasks will be dynamically added here -->
+                </div>
+                <div class="todo-stats">
+                    <span id="tasksCompleted">0</span> / <span id="totalTasks">0</span> completed
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="card quick-links">
+                <h2>🚀 Quick Links</h2>
+                <div class="links-container" id="linksContainer">
+                    <!-- Links will be dynamically added here -->
+                </div>
+                <div class="link-input">
+                    <input type="text" id="newLinkInput" placeholder="Name (e.g., Gmail)" maxlength="30">
+                    <input type="url" id="newLinkUrl" placeholder="https://gmail.com" maxlength="100">
+                    <button id="addLink" class="btn btn-primary">+</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
